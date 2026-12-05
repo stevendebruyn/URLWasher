@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0755a8">
+  <meta name="description" content="URL Washer cleans Microsoft Defender for Cloud Apps links, tracking parameters and referral clutter — right on your Mac.">
+  <title>URL Washer — Clean links, every time.</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --blue: #0755a8;
+      --blue-dark: #082e68;
+      --ink: #14243a;
+      --muted: #5b6b80;
+      --pale: #eef6ff;
+      --line: #dce7f3;
+      --white: #fff;
+      --radius: 22px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: #fff; line-height: 1.6; }
+    a { color: var(--blue); }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    header { color: white; background: linear-gradient(125deg, #082f70, #0879d5); overflow: hidden; }
+    nav { height: 76px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+    .brand { color:white; text-decoration:none; font-weight:750; font-size:1.15rem; letter-spacing:-.02em; }
+    nav .links { display:flex; gap:24px; flex-wrap:wrap; }
+    nav .links a { color:#e7f3ff; text-decoration:none; font-size:.94rem; }
+    nav .links a:hover { text-decoration:underline; }
+    .hero { display:grid; grid-template-columns: .9fr 1.1fr; align-items:center; gap:38px; padding:48px 0 70px; }
+    .eyebrow { color:#bfe4ff; text-transform:uppercase; font-weight:700; letter-spacing:.13em; font-size:.78rem; }
+    h1 { font-size:clamp(2.8rem, 6vw, 5rem); line-height:1.02; letter-spacing:-.055em; margin:14px 0 22px; }
+    .hero p { color:#e0efff; font-size:clamp(1.08rem, 2vw, 1.35rem); max-width:540px; margin:0; }
+    .hero img { display:block; width:100%; border-radius:18px; box-shadow:0 24px 70px #001c4d66; }
+    .hero-note { margin-top:26px; color:#d5eaff; font-size:.93rem; }
+    section { padding:78px 0; }
+    section.soft { background:var(--pale); }
+    .section-head { max-width:720px; margin-bottom:34px; }
+    h2 { font-size:clamp(2rem, 4vw, 3rem); line-height:1.12; letter-spacing:-.04em; margin:0 0 14px; }
+    .lead { color:var(--muted); font-size:1.12rem; margin:0; }
+    .feature-grid { display:grid; grid-template-columns:repeat(2, 1fr); gap:18px; }
+    .feature { background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:25px; }
+    .feature h3 { margin:0 0 8px; font-size:1.15rem; }
+    .feature p { color:var(--muted); margin:0; }
+    .split { display:grid; grid-template-columns:1fr 1fr; gap:42px; align-items:center; }
+    .shot { width:100%; display:block; border-radius:18px; border:1px solid var(--line); box-shadow:0 14px 40px #17365b18; }
+    ul.clean { padding-left:1.2rem; margin:18px 0 0; }
+    ul.clean li { margin:9px 0; }
+    .pill { display:inline-block; background:#e2f1ff; color:#0755a8; border-radius:99px; padding:5px 11px; font-size:.82rem; font-weight:700; margin-bottom:12px; }
+    .safety { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:30px; }
+    .safety article { background:white; border:1px solid var(--line); border-radius:18px; padding:22px; }
+    .safety h3 { margin:0 0 7px; font-size:1.05rem; }
+    .safety p { color:var(--muted); margin:0; font-size:.96rem; }
+    .permission { background:#fff; border-left:4px solid #1682d8; border-radius:0 14px 14px 0; padding:20px 22px; margin-top:28px; }
+    .permission p { margin:6px 0 0; color:var(--muted); }
+    .cta { background:linear-gradient(125deg, #082f70, #0879d5); color:white; border-radius:26px; padding:42px; display:flex; align-items:center; justify-content:space-between; gap:30px; }
+    .cta h2 { margin-bottom:8px; }
+    .cta p { color:#dceeff; margin:0; }
+    .button { display:inline-block; white-space:nowrap; background:white; color:#0755a8; padding:12px 19px; border-radius:12px; text-decoration:none; font-weight:750; }
+    footer { padding:32px 0 42px; color:var(--muted); font-size:.9rem; }
+    footer .foot { display:flex; justify-content:space-between; flex-wrap:wrap; gap:15px; }
+    footer a { margin-left:16px; }
+    @media (max-width:760px) {
+      nav { height:auto; padding:20px 0; align-items:flex-start; flex-direction:column; }
+      nav .links { gap:14px; }
+      .hero, .split { grid-template-columns:1fr; }
+      .hero { padding:35px 0 48px; }
+      .hero img { order:-1; }
+      section { padding:58px 0; }
+      .feature-grid, .safety { grid-template-columns:1fr; }
+      .cta { padding:30px; align-items:flex-start; flex-direction:column; }
+    }
+  </style>
+</head>
+<body>
+<header id="top">
+  <div class="wrap">
+    <nav aria-label="Main navigation">
+      <a class="brand" href="#top">URL Washer</a>
+      <div class="links">
+        <a href="#features">Features</a>
+        <a href="#rules">Your rules</a>
+        <a href="#privacy">Privacy & safety</a>
+        <a href="#support">Support</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <div>
+        <div class="eyebrow">A cleaner clipboard for macOS</div>
+        <h1>Clean links,<br>every time.</h1>
+        <p>Dirty tracking and referral links go in, crisp URLs come out. URL Washer quietly cleans links as you copy them — right from your menu bar.</p>
+        <div class="hero-note">Requires macOS 14 or later.</div>
+      </div>
+      <img src="assets/url-washer-promo.webp" alt="URL Washer turns long, tracking-filled links into clean URLs">
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="mcas">
+    <div class="wrap split">
+      <div>
+        <span class="pill">MCAS link repair</span>
+        <h2>Share the real link, not the wrapper.</h2>
+        <p class="lead">Microsoft Defender for Cloud Apps can rewrite links, leaving recipients with confusing or session-bound URLs. URL Washer recognises these wrappers and restores the destination.</p>
+        <ul class="clean">
+          <li>Removes the <code>.mcas.ms</code> hostname suffix.</li>
+          <li>Unwraps <code>mcas-proxyweb/certificate-checker</code> links, including nested or double-encoded wrappers.</li>
+          <li>Strips MCAS parameters such as <code>McasTsid</code> and <code>McasCSRF</code>.</li>
+          <li>Cleans destinations hidden inside other parameters.</li>
+          <li>Works with plain text, HTML and rich text, preserving copied email and document formatting.</li>
+        </ul>
+      </div>
+      <div>
+        <img class="shot" src="assets/url-washer-promo.webp" alt="Illustration of URL Washer cleaning rewritten links">
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="pill">Automatic link cleanup</span>
+        <h2>Then it cleans the rest.</h2>
+        <p class="lead">URL Washer removes common tracking and referral clutter while keeping the parts of a URL that matter.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature"><h3>Tracking parameters</h3><p>Removes campaign tags such as <code>utm_*</code>, advertising click IDs from Facebook, Google and Microsoft, email marketing tags and more.</p></article>
+        <article class="feature"><h3>Referral & affiliate links</h3><p>Site-specific rules target referral clutter on popular shops, video, music and social networks.</p></article>
+        <article class="feature"><h3>Custom rules</h3><p>Choose a website, then remove selected parameters or keep only the parameters you specify.</p></article>
+        <article class="feature"><h3>Live “Try it” test</h3><p>Test a URL against your rule before saving it, so you can see exactly what will change.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="rules">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="pill">Take control</span>
+        <h2>Your rules, your way.</h2>
+        <p class="lead">Built-in rules are editable, and you can create your own website-specific cleanup rules.</p>
+      </div>
+      <div class="split">
+        <img class="shot" src="assets/url-washer-custom-rules.webp" alt="URL Washer custom rule editor with website, path, parameters and live test fields">
+        <div>
+          <h3>Fine-tune every rule</h3>
+          <ul class="clean">
+            <li>Choose which websites a rule applies to.</li>
+            <li>Optionally limit it to a specific URL path.</li>
+            <li>Remove parameters or keep only the ones you choose.</li>
+            <li>Match optional parameter values and define exceptions.</li>
+            <li>Use the live test field to check the result.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="split" style="margin-top:54px">
+        <div>
+          <h3>Ready-made site-specific rules</h3>
+          <p class="lead">URL Washer includes rules for popular services and shops, including Amazon, AliExpress, eBay, Etsy, ASOS and bol.com. You can switch rules off or edit them whenever needed.</p>
+        </div>
+        <img class="shot" src="assets/url-washer-referral-rules.webp" alt="URL Washer list of built-in referral and affiliate cleanup rules">
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="privacy">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="pill">Built to be safe</span>
+        <h2>Careful by default. Private by design.</h2>
+        <p class="lead">URL Washer is designed to clean links without breaking the information they need to work.</p>
+      </div>
+      <div class="safety">
+        <article><h3>Unknown parameters stay</h3><p>When URL Washer does not know what a parameter does, it keeps it. When in doubt, a link is left untouched.</p></article>
+        <article><h3>Important links are protected</h3><p>Signed and sign-in links are never modified, helping preserve links that depend on their original values.</p></article>
+        <article><h3>Your clipboard stays local</h3><p>URL Washer processes links entirely on your Mac. Your clipboard is never sent anywhere.</p></article>
+        <article><h3>You stay in control</h3><p>Switch each cleaning type on or off from the menu bar, and edit built-in rules.</p></article>
+        <article><h3>Back up your rules</h3><p>Export and import rules to keep a backup or move your configuration to another Mac.</p></article>
+        <article><h3>Fits your workflow</h3><p>Enable the optional launch-at-login setting to have URL Washer ready when you need it.</p></article>
+      </div>
+      <div class="permission">
+        <strong>Why does macOS ask for paste permission?</strong>
+        <p>Recent versions of macOS may ask you to allow URL Washer to read what you copy (“Paste from other apps”). This permission is needed to clean links as you copy them. You can review or change it at any time in <strong>System Settings → Privacy & Security</strong>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="support">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>Need a hand?</h2>
+          <p>Questions, a problem to report, or a suggestion? Get in touch through the URL Washer GitHub project.</p>
+        </div>
+        <a class="button" href="https://github.com/stevendebruyn/URLWasher/issues" target="_blank" rel="noopener">Contact & report an issue</a>
+      </div>
+      <p style="color:var(--muted);font-size:.92rem;margin:22px 2px 0">URL Washer is an independent app and is not affiliated with or endorsed by Microsoft. Microsoft Defender for Cloud Apps is a trademark of Microsoft Corporation.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>© <span id="year">2026</span> URL Washer. Made for Mac.</div>
+    <div>
+      <a href="https://github.com/stevendebruyn/URLWasher/blob/main/PRIVACY_POLICY.md">Privacy Policy</a>
+      <a href="https://github.com/stevendebruyn/URLWasher">GitHub</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
