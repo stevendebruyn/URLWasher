@@ -56,6 +56,7 @@
   section.alt .note { background: var(--bg); }
   .cta { display: inline-block; background: var(--blue-bright); color: #fff; text-decoration: none; padding: 12px 22px; border-radius: 999px; font-weight: 600; margin-top: 8px; }
   .cta:hover { filter: brightness(1.08); }
+  .cta.hero-cta { background: #fff; color: var(--blue-dark); margin: 12px 14px 12px 0; }
   footer { border-top: 1px solid var(--line); padding: 32px 0 48px; color: var(--muted); font-size: 14px; }
   footer a { color: var(--muted); margin-right: 18px; }
   @media (max-width: 760px) {
@@ -76,6 +77,7 @@
       <a href="#control">Your control</a>
       <a href="#privacy">Privacy &amp; safety</a>
       <a href="#support">Support</a>
+      <a href="https://apps.apple.com/app/urlwasher/id6843345134">Download</a>
     </nav>
   </div>
 </header>
@@ -85,6 +87,7 @@
     <p class="eyebrow">A cleaner clipboard for macOS</p>
     <h1>Copy a messy link.<br>Paste a clean one.</h1>
     <p class="lead">URL Washer lives in your menu bar and cleans every link the moment you copy it. Tracking tags, affiliate codes, redirect pages and Microsoft Defender for Cloud Apps wrappers, gone.</p>
+    <a class="cta hero-cta" href="https://apps.apple.com/app/urlwasher/id6843345134">Download on the Mac App Store</a>
     <small>Requires macOS 14 or later.</small>
     <div class="hero-shot">
       <img class="shot" src="assets/screenshot-menu.webp" alt="The URL Washer menu bar menu with Remove MCAS, Remove tracking, Remove referrals and Unwrap redirect links switched on" width="2880" height="1800">
@@ -159,8 +162,8 @@
         <p>Everything is decoded locally. No link is ever opened or looked up.</p>
       </div>
       <div class="card">
-        <h3>For IT teams (optional)</h3>
-        <p>Restore the original address from Microsoft Safe Links, Proofpoint and Barracuda links. Off by default, because the scanner no longer checks the restored link.</p>
+        <h3>Security scanner links</h3>
+        <p>Restore the original address from Microsoft Safe Links, Proofpoint, Barracuda and Cisco links. The scanner no longer checks the restored link, so you can switch this on or off in Settings.</p>
       </div>
     </div>
   </div>
@@ -193,7 +196,7 @@
       <h2>Your clipboard, your rules.</h2>
       <ul class="ticks">
         <li><strong>Undo Last Wash</strong> puts the original link back on the clipboard.</li>
-        <li><strong>Skip Next Copy</strong> leaves one copy untouched, for example when you want to share a referral code.</li>
+        <li><strong>Disable</strong> pauses cleaning from the menu bar, for example when you want to share a referral code.</li>
         <li><strong>Exclude websites</strong> you never want cleaned.</li>
         <li><strong>View Log</strong> shows how many links were cleaned since the app started, plus the most recent ones. It is kept in memory only and starts again when the app restarts.</li>
         <li><strong>Your own rules:</strong> choose a website, then remove or keep only the parameters you want, with a live “Try it” test field.</li>
@@ -244,6 +247,14 @@
     <h2>Need a hand?</h2>
     <p class="intro">Problems, suggestions or bugs? Send an email and include your macOS version and, if possible, an example of the link that did not come out right.</p>
     <a class="cta" href="mailto:sdebruyn@telenet.be?subject=URL%20Washer">sdebruyn@telenet.be</a>
+  </div>
+</section>
+
+<section class="alt" id="download">
+  <div class="wrap">
+    <h2>Get URL Washer.</h2>
+    <p class="intro">Requires macOS 14 or later.</p>
+    <a class="cta" href="https://apps.apple.com/app/urlwasher/id6843345134">Download on the Mac App Store</a>
   </div>
 </section>
 
